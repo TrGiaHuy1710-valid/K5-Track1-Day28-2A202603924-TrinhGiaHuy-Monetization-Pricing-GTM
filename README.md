@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Trịnh Gia Huy
+- Mã học viên: 2A202603924
+- Lớp: K5-L3B
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (dùng Excel trong repo)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Trưởng phòng vận hành/IT trả cho phần ghi biên bản; tính 250.000đ/seat/tháng, mẫu 40 seat.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có; doanh thu 10.000.000đ, chi phí 2.823.396đ và biên lãi gộp 71,8%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán Sales-led qua Microsoft Teams; CAC true cost 47.000.000đ, ratio 1,8x, có người duyệt và audit trail.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (test mô phỏng 2 phút)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Bạn bán cho ai và tính tiền theo gì? | Giữ câu “trưởng phòng vận hành/IT” và thêm rõ “250.000đ/seat/tháng”. |
